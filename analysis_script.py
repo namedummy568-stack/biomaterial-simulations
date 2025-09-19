@@ -22,6 +22,8 @@ def calculate_stress_strain_curve(force_data, area, gauge_length):
 
     return stress, strain
 
+# This is a new comment for the pull request.
+
 if __name__ == "__main__":
     # Synthetic data for demonstration
     synthetic_force = np.array([0, 10, 20, 30, 40, 50])
